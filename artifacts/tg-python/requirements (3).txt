@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+telethon
+pydantic
+python-multipart
+phonenumbers
+PySocks
+python-socks[asyncio]
